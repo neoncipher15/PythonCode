@@ -20,5 +20,32 @@
 # _input_ = input("Enter your name: ")
 # print("Hello", _input_)
 
+# Single line comment
 
+# Operators in pythom
+
+# Arithmetic Operators
+
+# print(10 + 5)  # Addition
+# print(10 - 5)  # Subtraction
+# print(10 * 5)  # Multiplication
+# print(10 / 5)  # Division
+# print(10 % 3)  # Modulus
+# print(10 // 3) # Floor Division
+# print(10 ** 3) # Exponentiation
+
+
+# Relational Operators
+
+# print( 10 > 5)   # Greater than
+# print( 10 < 5)   # Less than
+# print( 10 >= 5)  # Greater than or equal to
+# print( 10 <= 5)  # Less than or equal to
+# print( 10 == 5)  # Equal to
+# print( 10 != 5)  # Not equal to
+
+# Logical Operators
+# print( True and False)  # Logical AND
+# print( True or False)   # Logical OR
+# print( not True)        # Logical NOT
 
